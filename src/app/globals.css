@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+/*
+ * Tailwind v4 is available as a fallback utility layer. The application is
+ * built primarily with MUI + the theme system; Tailwind is used only where it
+ * offers a cleaner solution. Global visual defaults live in the MUI theme
+ * (CssBaseline), so we keep this file minimal.
+ */
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+/* Ensure the app shell fills the viewport so the footer sits at the bottom. */
+body {
+  min-height: 100dvh;
+}

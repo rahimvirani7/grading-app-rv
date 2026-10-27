@@ -1,0 +1,11 @@
+/** Primary site navigation items. Single source shared by header and footer. */
+export interface NavLink {
+  label: string;
+  href: string;
+}
+
+export const navLinks: NavLink[] = [
+  { label: 'Home', href: '/' },
+  { label: 'Certificate Lookup', href: '/cert' },
+  { label: 'Grading', href: '/grading' },
+];
