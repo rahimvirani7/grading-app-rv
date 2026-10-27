@@ -8,9 +8,12 @@ import Footer from './Footer';
  */
 export default function SiteLayout({ children }: { children: React.ReactNode }) {
   return (
-    <Box sx={{ display: 'flex', flexDirection: 'column', minHeight: '100dvh' }}>
+    <Box
+      data-testid="site-layout"
+      sx={{ display: 'flex', flexDirection: 'column', minHeight: '100dvh' }}
+    >
       <Header />
-      <Box component="main" sx={{ flex: 1 }}>
+      <Box component="main" data-testid="site-main" sx={{ flex: 1 }}>
         {children}
       </Box>
       <Footer />

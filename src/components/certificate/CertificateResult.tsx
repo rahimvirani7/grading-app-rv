@@ -23,8 +23,9 @@ function DetailField({
   label: string;
   value: React.ReactNode;
 }) {
+  const key = label.toLowerCase().replace(/\s+/g, '-');
   return (
-    <Box>
+    <Box data-testid={`cert-field-${key}`}>
       <Typography variant="overline" color="text.secondary" component="dt">
         {label}
       </Typography>
@@ -61,11 +62,13 @@ export default function CertificateResult({
     <Paper
       variant="outlined"
       component="article"
+      data-testid="cert-result-card"
       aria-label={`Certificate ${certificateNumber}`}
       sx={{ overflow: 'hidden' }}
     >
       {/* Header band */}
       <Box
+        data-testid="cert-result-header"
         sx={{
           px: { xs: 3, md: 4 },
           py: 2.5,
@@ -84,7 +87,12 @@ export default function CertificateResult({
             <Typography variant="overline" sx={{ color: 'rgba(255,255,255,0.6)' }}>
               Certificate Number
             </Typography>
-            <Typography variant="h6" component="p" sx={{ lineHeight: 1.2 }}>
+            <Typography
+              variant="h6"
+              component="p"
+              data-testid="cert-result-number"
+              sx={{ lineHeight: 1.2 }}
+            >
               {certificateNumber}
             </Typography>
           </Box>
@@ -93,6 +101,7 @@ export default function CertificateResult({
           label="Verified"
           color="secondary"
           size="small"
+          data-testid="cert-result-verified-chip"
           sx={{ color: 'primary.dark' }}
         />
       </Box>
@@ -103,7 +112,12 @@ export default function CertificateResult({
             <Typography variant="overline" color="secondary.dark">
               {country ?? 'Coin'}
             </Typography>
-            <Typography variant="h4" component="h2" gutterBottom>
+            <Typography
+              variant="h4"
+              component="h2"
+              data-testid="cert-result-title"
+              gutterBottom
+            >
               {title}
             </Typography>
 
@@ -111,11 +125,21 @@ export default function CertificateResult({
               direction="row"
               spacing={1.5}
               useFlexGap
+              data-testid="cert-result-chips"
               sx={{ mb: 3, alignItems: 'center', flexWrap: 'wrap' }}
             >
-              <Chip label={`Grade · ${grade}`} color="primary" />
+              <Chip
+                label={`Grade · ${grade}`}
+                color="primary"
+                data-testid="cert-result-grade-chip"
+              />
               {designation && (
-                <Chip label={designation} variant="outlined" color="secondary" />
+                <Chip
+                  label={designation}
+                  variant="outlined"
+                  color="secondary"
+                  data-testid="cert-result-designation-chip"
+                />
               )}
             </Stack>
 
@@ -123,6 +147,7 @@ export default function CertificateResult({
 
             <Box
               component="dl"
+              data-testid="cert-result-fields"
               sx={{
                 display: 'grid',
                 gridTemplateColumns: { xs: '1fr 1fr', sm: 'repeat(3, 1fr)' },
@@ -157,7 +182,7 @@ export default function CertificateResult({
             )}
           </Grid>
 
-          <Grid size={{ xs: 12, md: 5 }}>
+          <Grid size={{ xs: 12, md: 5 }} data-testid="cert-result-images">
             <Grid container spacing={2}>
               <Grid size={6}>
                 <CoinImage src={obverseImage} label="Obverse" />

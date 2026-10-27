@@ -137,26 +137,39 @@ export const theme = createTheme({
           paddingInline: 24,
           paddingBlock: 10,
         },
-        containedPrimary: {
-          '&:hover': {
-            backgroundColor: palette.ink[900],
-          },
-        },
-        containedSecondary: {
-          color: palette.ink[900],
-          '&:hover': {
-            backgroundColor: palette.gold[600],
-          },
-        },
-        outlinedPrimary: {
-          borderColor: palette.stone[300],
-          color: palette.ink[800],
-          '&:hover': {
-            borderColor: palette.ink[800],
-            backgroundColor: 'transparent',
-          },
-        },
       },
+      // MUI v9 removed the `containedPrimary` / `outlinedPrimary` style-override
+      // slots. Variant + color combinations are now targeted via `variants`.
+      variants: [
+        {
+          props: { variant: 'contained', color: 'primary' },
+          style: {
+            '&:hover': {
+              backgroundColor: palette.ink[900],
+            },
+          },
+        },
+        {
+          props: { variant: 'contained', color: 'secondary' },
+          style: {
+            color: palette.ink[900],
+            '&:hover': {
+              backgroundColor: palette.gold[600],
+            },
+          },
+        },
+        {
+          props: { variant: 'outlined', color: 'primary' },
+          style: {
+            borderColor: palette.stone[300],
+            color: palette.ink[800],
+            '&:hover': {
+              borderColor: palette.ink[800],
+              backgroundColor: 'transparent',
+            },
+          },
+        },
+      ],
     },
 
     MuiPaper: {

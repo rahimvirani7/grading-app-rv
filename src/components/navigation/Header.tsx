@@ -47,6 +47,7 @@ export default function Header() {
     <AppBar
       position="sticky"
       component="header"
+      data-testid="site-header"
       sx={{
         backgroundColor: scrolled
           ? 'rgba(250, 248, 243, 0.9)'
@@ -69,6 +70,7 @@ export default function Header() {
             spacing={1}
             component="nav"
             aria-label="Primary"
+            data-testid="header-nav-desktop"
             sx={{ display: { xs: 'none', md: 'flex' }, alignItems: 'center' }}
           >
             {navLinks.map((link) => (
@@ -76,6 +78,7 @@ export default function Header() {
                 key={link.href}
                 component={NextLink}
                 href={link.href}
+                data-testid={`header-nav-link-${link.href === '/' ? 'home' : link.href.replace(/\//g, '')}`}
                 aria-current={isActive(link.href) ? 'page' : undefined}
                 sx={{
                   color: isActive(link.href) ? 'primary.main' : 'text.secondary',
@@ -93,6 +96,7 @@ export default function Header() {
               href="/cert"
               variant="contained"
               color="primary"
+              data-testid="header-cta-verify"
               sx={{ ml: 1 }}
             >
               Verify Certificate
@@ -104,6 +108,7 @@ export default function Header() {
             edge="end"
             color="inherit"
             aria-label="Open navigation menu"
+            data-testid="header-menu-button"
             onClick={() => setMobileOpen(true)}
             sx={{ display: { xs: 'inline-flex', md: 'none' }, color: 'primary.main' }}
           >
@@ -117,6 +122,7 @@ export default function Header() {
         open={mobileOpen}
         onClose={closeDrawer}
         ModalProps={{ keepMounted: true }}
+        data-testid="header-drawer"
         slotProps={{ paper: { sx: { width: { xs: '80%', sm: 320 } } } }}
       >
         <Box
@@ -129,12 +135,16 @@ export default function Header() {
           }}
         >
           <Logo />
-          <IconButton aria-label="Close navigation menu" onClick={closeDrawer}>
+          <IconButton
+            aria-label="Close navigation menu"
+            data-testid="header-drawer-close"
+            onClick={closeDrawer}
+          >
             <CloseIcon />
           </IconButton>
         </Box>
         <Divider />
-        <Box component="nav" aria-label="Primary mobile">
+        <Box component="nav" aria-label="Primary mobile" data-testid="header-nav-mobile">
           <List>
             {navLinks.map((link) => (
               <ListItem key={link.href} disablePadding>
@@ -143,6 +153,7 @@ export default function Header() {
                   href={link.href}
                   onClick={closeDrawer}
                   selected={isActive(link.href)}
+                  data-testid={`header-drawer-link-${link.href === '/' ? 'home' : link.href.replace(/\//g, '')}`}
                   aria-current={isActive(link.href) ? 'page' : undefined}
                 >
                   <ListItemText
@@ -166,6 +177,7 @@ export default function Header() {
             variant="contained"
             color="primary"
             fullWidth
+            data-testid="header-drawer-cta-verify"
           >
             Verify Certificate
           </Button>

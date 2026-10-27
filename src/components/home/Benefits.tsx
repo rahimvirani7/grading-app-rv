@@ -30,15 +30,20 @@ const ICONS: Record<string, IconComponent> = {
 export default function Benefits({ benefits }: { benefits: Benefit[] }) {
   return (
     <Section
+      testId="benefits-section"
       eyebrow="Why professional grading"
       title="Grading that stands up to scrutiny"
       subtitle="Every coin receives the same rigorous, documented treatment so its grade means something — now and decades from now."
     >
-      <Grid container spacing={3}>
+      <Grid container spacing={3} data-testid="benefits-grid">
         {benefits.map((benefit) => {
           const Icon = ICONS[benefit.id] ?? VerifiedOutlinedIcon;
           return (
-            <Grid key={benefit.id} size={{ xs: 12, sm: 6, md: 4 }}>
+            <Grid
+              key={benefit.id}
+              size={{ xs: 12, sm: 12, md: 4 }}
+              data-testid={`benefit-card-${benefit.id}`}
+            >
               <Card sx={{ height: '100%' }}>
                 <CardContent sx={{ p: 3.5 }}>
                   <Box

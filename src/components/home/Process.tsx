@@ -13,13 +13,18 @@ export default function Process({ steps }: { steps: ProcessStep[] }) {
   return (
     <Section
       tinted
+      testId="process-section"
       eyebrow="The process"
       title="From submission to certified coin"
       subtitle="A clear, consistent path every coin follows through our grading room."
     >
-      <Grid container spacing={{ xs: 3, md: 2 }}>
+      <Grid container spacing={{ xs: 3, md: 2 }} data-testid="process-grid">
         {steps.map((step) => (
-          <Grid key={step.step} size={{ xs: 12, sm: 6, md: 'grow' }}>
+          <Grid
+            key={step.step}
+            size={{ xs: 12, sm: 12, md: 'grow' }}
+            data-testid={`process-step-${step.step}`}
+          >
             <Stack spacing={1.5} sx={{ height: '100%' }}>
               <Box
                 sx={{

@@ -78,12 +78,13 @@ export default function CertificateSearch() {
   const isLoading = status === 'loading';
 
   return (
-    <Box>
+    <Box data-testid="cert-search">
       <Paper
         variant="outlined"
         component="form"
         onSubmit={handleSubmit}
         noValidate
+        data-testid="cert-search-form"
         sx={{ p: { xs: 2.5, md: 3 } }}
       >
         <Stack
@@ -94,6 +95,7 @@ export default function CertificateSearch() {
           <TextField
             fullWidth
             inputRef={inputRef}
+            data-testid="cert-search-input"
             label="Certificate Number"
             placeholder="e.g. RV-100001"
             value={query}
@@ -129,6 +131,7 @@ export default function CertificateSearch() {
               variant="contained"
               color="primary"
               size="large"
+              data-testid="cert-search-submit"
               disabled={isLoading}
               startIcon={
                 isLoading ? (
@@ -149,6 +152,7 @@ export default function CertificateSearch() {
                 variant="text"
                 color="primary"
                 size="large"
+                data-testid="cert-search-reset"
                 onClick={handleReset}
                 disabled={isLoading}
                 startIcon={<RestartAltIcon />}
@@ -161,9 +165,9 @@ export default function CertificateSearch() {
       </Paper>
 
       {/* Result area — polite live region for screen readers. */}
-      <Box aria-live="polite" sx={{ mt: 3 }}>
+      <Box aria-live="polite" data-testid="cert-result-region" sx={{ mt: 3 }}>
         {status === 'notFound' && (
-          <Alert severity="warning" variant="outlined">
+          <Alert severity="warning" variant="outlined" data-testid="cert-not-found-alert">
             <AlertTitle>Certificate not found</AlertTitle>
             We couldn’t find a certificate matching{' '}
             <Box component="span" sx={{ fontWeight: 700 }}>
@@ -182,7 +186,11 @@ export default function CertificateSearch() {
         )}
 
         {status === 'idle' && (
-          <Typography variant="body2" color="text.secondary">
+          <Typography
+            variant="body2"
+            color="text.secondary"
+            data-testid="cert-idle-hint"
+          >
             Enter a certificate number above to view a graded coin. For this
             demo, try RV-100001 through RV-100008.
           </Typography>

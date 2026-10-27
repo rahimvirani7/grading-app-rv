@@ -28,23 +28,28 @@ export default function FaqAccordion({ items }: { items: FAQItem[] }) {
     };
 
   return (
-    <Box>
+    <Box data-testid="faq-list">
       {items.map((item) => (
         <Accordion
           key={item.id}
           expanded={expanded === item.id}
           onChange={handleChange(item.id)}
+          data-testid={`faq-item-${item.id}`}
         >
           <AccordionSummary
             expandIcon={<ExpandMoreIcon />}
             aria-controls={`${item.id}-content`}
             id={`${item.id}-header`}
+            data-testid={`faq-question-${item.id}`}
           >
             <Typography variant="h6" component="h3">
               {item.question}
             </Typography>
           </AccordionSummary>
-          <AccordionDetails id={`${item.id}-content`}>
+          <AccordionDetails
+            id={`${item.id}-content`}
+            data-testid={`faq-answer-${item.id}`}
+          >
             <Typography variant="body1" color="text.secondary">
               {item.answer}
             </Typography>

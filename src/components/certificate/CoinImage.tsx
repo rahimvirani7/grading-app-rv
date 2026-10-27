@@ -23,9 +23,10 @@ export default function CoinImage({
 }) {
   const [errored, setErrored] = React.useState(false);
   const showImage = Boolean(src) && !errored;
+  const key = label.toLowerCase().replace(/\s+/g, '-');
 
   return (
-    <Box>
+    <Box data-testid={`coin-image-${key}`}>
       <Box
         sx={{
           position: 'relative',

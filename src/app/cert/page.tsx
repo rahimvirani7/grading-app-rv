@@ -19,13 +19,16 @@ export const metadata: Metadata = {
 export default function CertPage() {
   return (
     <>
-      <Box sx={{ backgroundColor: 'grey.100', borderBottom: '1px solid', borderColor: 'divider' }}>
+      <Box
+        data-testid="cert-page-intro"
+        sx={{ backgroundColor: 'grey.100', borderBottom: '1px solid', borderColor: 'divider' }}
+      >
         <Container sx={{ py: { xs: 5, md: 7 } }}>
           <Stack spacing={1.5} sx={{ maxWidth: 640 }}>
             <Typography variant="overline" color="secondary.dark">
               Certificate Lookup
             </Typography>
-            <Typography variant="h2" component="h1">
+            <Typography variant="h2" component="h1" data-testid="cert-page-title">
               Verify a graded coin
             </Typography>
             <Typography variant="subtitle1" color="text.secondary">
@@ -36,7 +39,7 @@ export default function CertPage() {
         </Container>
       </Box>
 
-      <Container sx={{ py: { xs: 5, md: 7 } }}>
+      <Container data-testid="cert-page-body" sx={{ py: { xs: 5, md: 7 } }}>
         <CertificateSearch />
       </Container>
     </>

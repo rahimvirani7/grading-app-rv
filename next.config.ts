@@ -13,6 +13,10 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 
 const nextConfig: NextConfig = {
   output: 'export',
+  // Explicit so React DevTools reliably exposes component "view source" jumps
+  // during development, which pairs with the data-testid hooks for locating
+  // the exact component/line when adjusting styles.
+  reactStrictMode: true,
   basePath: basePath || undefined,
   assetPrefix: basePath || undefined,
   images: {

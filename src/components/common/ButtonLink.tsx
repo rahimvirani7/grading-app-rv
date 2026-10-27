@@ -15,6 +15,8 @@ import Button, { type ButtonProps } from '@mui/material/Button';
  */
 export type ButtonLinkProps = Omit<ButtonProps<typeof NextLink>, 'component'> & {
   href: string;
+  /** Allow a stable dev-tools / test hook to pass through to the DOM. */
+  'data-testid'?: string;
 };
 
 export default function ButtonLink(props: ButtonLinkProps) {

@@ -26,6 +26,7 @@ export default async function GradingPage() {
   return (
     <>
       <Box
+        data-testid="grading-page-intro"
         sx={{
           backgroundColor: 'primary.dark',
           color: 'common.white',
@@ -38,7 +39,7 @@ export default async function GradingPage() {
             <Typography variant="overline" sx={{ color: 'secondary.light' }}>
               Grading Information
             </Typography>
-            <Typography variant="h2" component="h1">
+            <Typography variant="h2" component="h1" data-testid="grading-page-title">
               Understanding coin grading
             </Typography>
             <Typography
@@ -52,18 +53,19 @@ export default async function GradingPage() {
         </Container>
       </Box>
 
-      <Container sx={{ py: { xs: 6, md: 9 } }}>
+      <Container data-testid="grading-page-body" sx={{ py: { xs: 6, md: 9 } }}>
         <Grid container spacing={{ xs: 5, md: 6 }}>
-          <Grid size={{ xs: 12, md: 8 }}>
+          <Grid size={{ xs: 12, md: 8 }} data-testid="grading-faq-column">
             <Typography variant="h3" component="h2" sx={{ mb: 3 }}>
               Frequently asked questions
             </Typography>
             <FaqAccordion items={faqs} />
           </Grid>
 
-          <Grid size={{ xs: 12, md: 4 }}>
+          <Grid size={{ xs: 12, md: 4 }} data-testid="grading-sidebar">
             <Paper
               variant="outlined"
+              data-testid="grading-sidebar-card"
               sx={{ p: 3.5, position: { md: 'sticky' }, top: { md: 96 } }}
             >
               <Typography variant="h5" component="h2" gutterBottom>
@@ -78,6 +80,7 @@ export default async function GradingPage() {
                 variant="contained"
                 color="primary"
                 fullWidth
+                data-testid="grading-sidebar-cta"
                 endIcon={<ArrowForwardIcon />}
               >
                 Verify a Certificate

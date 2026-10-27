@@ -15,6 +15,7 @@ import RotatingCoin from './RotatingCoin';
 export default function Hero() {
   return (
     <Box
+      data-testid="hero-section"
       sx={{
         position: 'relative',
         overflow: 'hidden',
@@ -26,16 +27,21 @@ export default function Hero() {
     >
       <Container sx={{ py: { xs: 8, md: 14 } }}>
         <Grid container spacing={{ xs: 6, md: 4 }} sx={{ alignItems: 'center' }}>
-          <Grid size={{ xs: 12, md: 7 }}>
+          <Grid size={{ xs: 12, md: 7 }} data-testid="hero-content">
             <Stack spacing={3} sx={{ maxWidth: 620 }}>
-              <Typography variant="overline" sx={{ color: 'secondary.light' }}>
+              <Typography
+                variant="overline"
+                data-testid="hero-eyebrow"
+                sx={{ color: 'secondary.light' }}
+              >
                 Precision · Trust · Provenance
               </Typography>
-              <Typography variant="h1" component="h1">
+              <Typography variant="h1" component="h1" data-testid="hero-headline">
                 Professional coin grading you can verify.
               </Typography>
               <Typography
                 variant="subtitle1"
+                data-testid="hero-subcopy"
                 sx={{ color: 'rgba(255,255,255,0.8)', maxWidth: 520 }}
               >
                 Independent authentication, consistent grading, and a permanent
@@ -52,6 +58,7 @@ export default function Hero() {
                   variant="contained"
                   color="secondary"
                   size="large"
+                  data-testid="hero-cta-primary"
                   endIcon={<ArrowForwardIcon />}
                 >
                   Verify a Certificate
@@ -60,6 +67,7 @@ export default function Hero() {
                   href="/grading"
                   variant="outlined"
                   size="large"
+                  data-testid="hero-cta-secondary"
                   sx={{
                     color: 'common.white',
                     borderColor: 'rgba(255,255,255,0.4)',
@@ -75,7 +83,13 @@ export default function Hero() {
             </Stack>
           </Grid>
 
-          <Grid size={{ xs: 12, md: 5 }}>
+          {/* Coin visual is hidden at and below 899px (< md), where the 3D
+              animation gets clunky and the layout is better single-column. */}
+          <Grid
+            size={{ xs: 12, md: 5 }}
+            data-testid="hero-coin"
+            sx={{ display: { xs: 'none', md: 'block' } }}
+          >
             <Box
               sx={{
                 display: 'flex',

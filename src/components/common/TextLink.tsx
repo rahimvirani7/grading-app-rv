@@ -13,6 +13,8 @@ import MuiLink, { type LinkProps } from '@mui/material/Link';
  */
 export type TextLinkProps = Omit<LinkProps<typeof NextLink>, 'component'> & {
   href: string;
+  /** Allow a stable dev-tools / test hook to pass through to the DOM. */
+  'data-testid'?: string;
 };
 
 export default function TextLink(props: TextLinkProps) {

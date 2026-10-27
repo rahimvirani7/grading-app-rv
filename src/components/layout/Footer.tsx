@@ -18,6 +18,7 @@ export default function Footer() {
   return (
     <Box
       component="footer"
+      data-testid="site-footer"
       sx={{
         mt: 'auto',
         backgroundColor: 'primary.dark',
@@ -27,10 +28,11 @@ export default function Footer() {
     >
       <Container>
         <Grid container spacing={{ xs: 4, md: 6 }}>
-          <Grid size={{ xs: 12, md: 5 }}>
+          <Grid size={{ xs: 12, md: 5 }} data-testid="footer-brand">
             <Logo contrast />
             <Typography
               variant="body2"
+              data-testid="footer-tagline"
               sx={{ mt: 2, maxWidth: 360, color: 'rgba(255,255,255,0.7)' }}
             >
               Independent coin grading and certification. Authenticate, grade,
@@ -38,18 +40,25 @@ export default function Footer() {
             </Typography>
           </Grid>
 
-          <Grid size={{ xs: 6, md: 3 }}>
+          <Grid size={{ xs: 12, sm: 12, md: 3 }} data-testid="footer-nav">
             <Typography
               variant="overline"
               sx={{ color: 'rgba(255,255,255,0.5)' }}
             >
               Navigate
             </Typography>
-            <Stack component="nav" aria-label="Footer" spacing={1} sx={{ mt: 1.5 }}>
+            <Stack
+              component="nav"
+              aria-label="Footer"
+              data-testid="footer-nav-list"
+              spacing={1}
+              sx={{ mt: 1.5 }}
+            >
               {navLinks.map((link) => (
                 <TextLink
                   key={link.href}
                   href={link.href}
+                  data-testid={`footer-nav-link-${link.href === '/' ? 'home' : link.href.replace(/\//g, '')}`}
                   sx={{
                     color: 'rgba(255,255,255,0.8)',
                     '&:hover': { color: 'secondary.light' },
@@ -61,7 +70,7 @@ export default function Footer() {
             </Stack>
           </Grid>
 
-          <Grid size={{ xs: 6, md: 4 }}>
+          <Grid size={{ xs: 12, sm: 12, md: 4 }} data-testid="footer-contact">
             <Typography
               variant="overline"
               sx={{ color: 'rgba(255,255,255,0.5)' }}
@@ -69,19 +78,22 @@ export default function Footer() {
               Contact
             </Typography>
             <Stack spacing={1} sx={{ mt: 1.5, color: 'rgba(255,255,255,0.8)' }}>
-              <Typography variant="body2">
+              <Typography variant="body2" data-testid="footer-contact-address">
                 1 Example Plaza, Suite 000
               </Typography>
               <Typography variant="body2">Placeholder City, ST 00000</Typography>
               <Typography variant="body2">
                 <MuiLink
                   href="mailto:info@example.com"
+                  data-testid="footer-contact-email"
                   sx={{ color: 'inherit', '&:hover': { color: 'secondary.light' } }}
                 >
                   info@example.com
                 </MuiLink>
               </Typography>
-              <Typography variant="body2">(000) 000-0000</Typography>
+              <Typography variant="body2" data-testid="footer-contact-phone">
+                (000) 000-0000
+              </Typography>
             </Stack>
           </Grid>
         </Grid>
@@ -91,6 +103,7 @@ export default function Footer() {
         <Stack
           direction={{ xs: 'column', sm: 'row' }}
           spacing={1}
+          data-testid="footer-bottom-bar"
           sx={{
             justifyContent: 'space-between',
             alignItems: { xs: 'flex-start', sm: 'center' },

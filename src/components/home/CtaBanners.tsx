@@ -14,10 +14,13 @@ import ButtonLink from '@/components/common/ButtonLink';
  */
 export default function CtaBanners() {
   return (
-    <Box sx={{ py: { xs: 7, md: 11 }, backgroundColor: 'background.default' }}>
+    <Box
+      data-testid="cta-banners"
+      sx={{ py: { xs: 7, md: 11 }, backgroundColor: 'background.default' }}
+    >
       <Container>
         <Grid container spacing={3}>
-          <Grid size={{ xs: 12, md: 6 }}>
+          <Grid size={{ xs: 12, md: 6 }} data-testid="cta-verify-panel">
             <Paper
               variant="outlined"
               sx={{
@@ -45,6 +48,7 @@ export default function CtaBanners() {
                     href="/cert"
                     variant="contained"
                     color="secondary"
+                    data-testid="cta-verify-button"
                     endIcon={<ArrowForwardIcon />}
                   >
                     Verify a Certificate
@@ -54,7 +58,7 @@ export default function CtaBanners() {
             </Paper>
           </Grid>
 
-          <Grid size={{ xs: 12, md: 6 }}>
+          <Grid size={{ xs: 12, md: 6 }} data-testid="cta-grading-panel">
             <Paper
               variant="outlined"
               sx={{ p: { xs: 4, md: 5 }, height: '100%' }}
@@ -79,6 +83,7 @@ export default function CtaBanners() {
                     href="/grading"
                     variant="outlined"
                     color="primary"
+                    data-testid="cta-grading-button"
                     endIcon={<ArrowForwardIcon />}
                   >
                     Explore Grading

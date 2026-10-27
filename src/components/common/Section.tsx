@@ -21,6 +21,8 @@ interface SectionProps {
   sx?: SxProps<Theme>;
   /** Heading level for correct document outline (defaults to h2). */
   component?: 'h2' | 'h3';
+  /** Stable hook for dev tools / tests, applied to the section root. */
+  testId?: string;
 }
 
 /**
@@ -38,11 +40,13 @@ export default function Section({
   id,
   sx,
   component = 'h2',
+  testId,
 }: SectionProps) {
   return (
     <Box
       component="section"
       id={id}
+      data-testid={testId}
       sx={{
         py: { xs: 7, md: 11 },
         backgroundColor: tinted ? 'grey.100' : 'background.default',
@@ -53,6 +57,7 @@ export default function Section({
         {(eyebrow || title || subtitle) && (
           <Stack
             spacing={1.5}
+            data-testid={testId ? `${testId}-header` : undefined}
             sx={{
               mb: { xs: 4, md: 6 },
               maxWidth: 720,

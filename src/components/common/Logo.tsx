@@ -16,6 +16,7 @@ export default function Logo({ contrast = false }: { contrast?: boolean }) {
     <TextLink
       href="/"
       aria-label="Meridian Coin Grading — home"
+      data-testid={contrast ? 'logo-contrast' : 'logo'}
       sx={{ display: 'inline-flex' }}
     >
       <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center' }}>
