@@ -8,6 +8,7 @@ import Typography from '@mui/material/Typography';
 import Box from '@mui/material/Box';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import type { FAQItem } from '@/types';
+import { palette } from '@/theme/colors';
 
 /**
  * Keyboard-accessible FAQ list rendered from a data array.
@@ -23,9 +24,9 @@ export default function FaqAccordion({ items }: { items: FAQItem[] }) {
 
   const handleChange =
     (panelId: string) =>
-    (_event: React.SyntheticEvent, isExpanded: boolean) => {
-      setExpanded(isExpanded ? panelId : false);
-    };
+      (_event: React.SyntheticEvent, isExpanded: boolean) => {
+        setExpanded(isExpanded ? panelId : false);
+      };
 
   return (
     <Box data-testid="faq-list">
@@ -41,6 +42,7 @@ export default function FaqAccordion({ items }: { items: FAQItem[] }) {
             aria-controls={`${item.id}-content`}
             id={`${item.id}-header`}
             data-testid={`faq-question-${item.id}`}
+            sx={{ backgroundColor: expanded === item.id ? palette.gold[100] : palette.white }}
           >
             <Typography variant="h6" component="h3">
               {item.question}
@@ -49,6 +51,7 @@ export default function FaqAccordion({ items }: { items: FAQItem[] }) {
           <AccordionDetails
             id={`${item.id}-content`}
             data-testid={`faq-answer-${item.id}`}
+            sx={{ backgroundColor: expanded === item.id ? palette.gold[100] : palette.white }}
           >
             <Typography variant="body1" color="text.secondary">
               {item.answer}
