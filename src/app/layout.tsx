@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter, Playfair_Display } from 'next/font/google';
+import { Inter, Playfair_Display, Source_Serif_4 } from 'next/font/google';
 import ThemeRegistry from '@/theme/ThemeRegistry';
 import SiteLayout from '@/components/layout/SiteLayout';
 import './globals.css';
@@ -15,6 +15,13 @@ const serif = Playfair_Display({
   display: 'swap',
   weight: ['400', '500', '600', '700'],
   variable: '--font-serif',
+});
+
+const serifAlt = Source_Serif_4({
+  subsets: ['latin'],
+  display: 'swap',
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-serif-alt',
 });
 
 export const metadata: Metadata = {
@@ -48,7 +55,7 @@ export default function RootLayout({
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${sans.variable} ${serif.variable}`}
+      className={`${sans.variable} ${serif.variable} ${serifAlt.variable}`}
     >
       <body>
         <ThemeRegistry>

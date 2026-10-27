@@ -53,6 +53,9 @@ export default function Logo({ contrast = false }: { contrast?: boolean }) {
             fill="currentColor"
             style={{ color: 'var(--mui-palette-secondary-main)' }}
           />
+          {/* <svg viewBox="0 0 600 450" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 300 81 l 15 66 l 40 -55 l -11 67 l 58 -36 l -36 58 l 67 -11 l -55 40 l 66 15 l -66 15 l 55 40 l -67 -11 l 36 58 l -58 -36 l 11 67 l -40 -55 l -15 66 l -15 -66 l -40 55 l 11 -67 l -58 36 l 36 -58 l -67 11 l 55 -40 l -66 -15 l 66 -15 l -55 -40 l 67 11 l -36 -58 l 58 36 l -11 -67 l 40 55 l 15 -66 Z" fill="currentColor" style={{ color: 'var(--mui-palette-secondary-main)' }} strokeWidth={2.5} strokeLinejoin="round" strokeLinecap="round" />
+          </svg> */}
         </Box>
         <Box>
           <Typography

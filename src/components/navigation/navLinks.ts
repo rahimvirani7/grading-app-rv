@@ -7,5 +7,5 @@ export interface NavLink {
 export const navLinks: NavLink[] = [
   { label: 'Home', href: '/' },
   { label: 'Certificate Lookup', href: '/cert' },
-  { label: 'Grading', href: '/grading' },
+  { label: 'How It Works', href: '/grading' },
 ];

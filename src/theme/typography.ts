@@ -11,10 +11,12 @@ import type { ThemeOptions } from '@mui/material/styles';
 
 const serif =
   'var(--font-serif), "Playfair Display", Georgia, "Times New Roman", serif';
+const serifAlt =
+  'var(--font-serif-alt), "Source Serif 4", Georgia, "Times New Roman", serif';
 const sans =
   'var(--font-sans), "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif';
 
-export const fontFamilies = { serif, sans } as const;
+export const fontFamilies = { serif, serifAlt, sans } as const;
 
 export const typography: ThemeOptions['typography'] = {
   fontFamily: sans,
@@ -45,7 +47,7 @@ export const typography: ThemeOptions['typography'] = {
     lineHeight: 1.2,
   },
   h4: {
-    fontFamily: serif,
+    fontFamily: serifAlt,
     fontWeight: 600,
     fontSize: '1.5rem',
     lineHeight: 1.25,

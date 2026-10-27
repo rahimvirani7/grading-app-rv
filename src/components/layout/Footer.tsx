@@ -113,7 +113,7 @@ export default function Footer() {
             © {year} Meridian Coin Grading. All rights reserved.
           </Typography>
           <Typography variant="caption" sx={{ color: 'rgba(255,255,255,0.5)' }}>
-            Sample content for demonstration purposes only.
+            Content protected by digital copyright laws.
           </Typography>
         </Stack>
       </Container>

@@ -147,19 +147,19 @@ export default function CertificateSearch() {
             {(status === 'found' ||
               status === 'notFound' ||
               query.length > 0) && (
-              <Button
-                type="button"
-                variant="text"
-                color="primary"
-                size="large"
-                data-testid="cert-search-reset"
-                onClick={handleReset}
-                disabled={isLoading}
-                startIcon={<RestartAltIcon />}
-              >
-                Reset
-              </Button>
-            )}
+                <Button
+                  type="button"
+                  variant="text"
+                  color="primary"
+                  size="large"
+                  data-testid="cert-search-reset"
+                  onClick={handleReset}
+                  disabled={isLoading}
+                  startIcon={<RestartAltIcon />}
+                >
+                  Reset
+                </Button>
+              )}
           </Stack>
         </Stack>
       </Paper>
@@ -173,11 +173,7 @@ export default function CertificateSearch() {
             <Box component="span" sx={{ fontWeight: 700 }}>
               {searchedTerm}
             </Box>
-            . Check the number and try again. Try a sample such as{' '}
-            <Box component="span" sx={{ fontWeight: 700 }}>
-              RV-100001
-            </Box>
-            .
+            . Check the number and try again.
           </Alert>
         )}
 
@@ -191,8 +187,7 @@ export default function CertificateSearch() {
             color="text.secondary"
             data-testid="cert-idle-hint"
           >
-            Enter a certificate number above to view a graded coin. For this
-            demo, try RV-100001 through RV-100008.
+            Enter a valid certificate number above to view the coin details.
           </Typography>
         )}
       </Box>

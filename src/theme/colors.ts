@@ -13,7 +13,7 @@
 export const palette = {
   // Deep, authoritative navy — the primary brand color.
   ink: {
-    900: '#0B1220',
+    900: '#0E1627',
     800: '#111B2E',
     700: '#1A273F',
     600: '#24344F',
