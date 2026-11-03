@@ -32,9 +32,10 @@ host (e.g. GitHub Pages).
 
 | Route      | Description                                   |
 | ---------- | --------------------------------------------- |
-| `/`        | Landing page with hero + rotating coin, benefits, process, and CTAs |
-| `/cert`    | Certificate lookup (client-side, mock data)   |
-| `/grading` | Grading information / FAQ (MUI accordions)    |
+| `/`             | Landing page with hero + rotating coin, benefits, process, and CTAs |
+| `/cert`         | Certificate lookup (client-side, mock data)   |
+| `/grading`      | Grading information / FAQ (MUI accordions)    |
+| `/service-fees` | Grading & conservation service fees (tabulated, mock data) |
 
 For the certificate demo, try certificate numbers `RV-100001` through
 `RV-100008`. Lookup is case-insensitive and trims whitespace.
@@ -47,19 +48,22 @@ src/
 │   ├── layout.tsx       # Fonts, ThemeRegistry, SiteLayout, global metadata
 │   ├── page.tsx         # Landing page
 │   ├── cert/page.tsx    # Certificate lookup
-│   └── grading/page.tsx # Grading FAQ
+│   ├── grading/page.tsx # Grading FAQ
+│   └── service-fees/page.tsx # Grading & conservation fees
 ├── components/
 │   ├── layout/          # SiteLayout shell + Footer
 │   ├── navigation/      # Header (responsive) + nav links
 │   ├── home/            # Hero, RotatingCoin, Benefits, Process, CTAs
 │   ├── certificate/     # Search, result card, coin image
 │   ├── grading/         # FAQ accordion
+│   ├── service-fees/    # Fee group table + conservation table
 │   └── common/          # Logo, Section
 ├── data/
 │   ├── certificates.ts  # Data-access layer (findCertificateByNumber, ...)
 │   ├── faqs.ts
 │   ├── landing.ts
-│   └── mock/            # Mock content (certificates, faqs, landing)
+│   ├── service-fees.ts  # Data-access layer (getServiceFees)
+│   └── mock/            # Mock content (certificates, faqs, landing, service-fees)
 ├── theme/               # MUI design system (single source of truth)
 │   ├── colors.ts        # Color tokens
 │   ├── typography.ts    # Type scale + font families
