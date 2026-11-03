@@ -20,6 +20,7 @@ import useScrollTrigger from '@mui/material/useScrollTrigger';
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
 import Logo from '@/components/common/Logo';
+import { palette } from '@/theme/colors';
 import { navLinks } from './navLinks';
 
 /**
@@ -82,6 +83,11 @@ export default function Header() {
                 aria-current={isActive(link.href) ? 'page' : undefined}
                 sx={{
                   color: isActive(link.href) ? 'primary.main' : 'text.secondary',
+                  borderBottom: isActive(link.href)
+                    ? `2px solid ${palette.gold[700]}`
+                    : '2px solid transparent',
+                  borderRadius: 0,
+                  padding: '10px 16px',
                   fontWeight: isActive(link.href) ? 700 : 600,
                   textTransform: 'none',
                   letterSpacing: 0,
