@@ -12,7 +12,7 @@ import type { Certificate } from '@/types';
 /**
  * Reusable, presentation-only certificate result card.
  *
- * Takes a Certificate and renders it — it has no knowledge of how the data was
+ * Takes a Certificate and renders it - it has no knowledge of how the data was
  * obtained (mock, CMS, or Supabase), keeping the UI decoupled from the source.
  */
 

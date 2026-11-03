@@ -4,7 +4,7 @@ import { palette } from './colors';
 import { typography } from './typography';
 
 /**
- * Restrained, precise shadow ramp — nothing floaty or SaaS-like. MUI requires
+ * Restrained, precise shadow ramp - nothing floaty or SaaS-like. MUI requires
  * exactly 25 entries (index 0 = "none"); typed as a tuple via `Shadows`.
  */
 const shadows: Shadows = [
@@ -36,7 +36,7 @@ const shadows: Shadows = [
 ];
 
 /**
- * The central MUI theme — the single source of truth for the design system.
+ * The central MUI theme - the single source of truth for the design system.
  *
  * All design decisions (colors, spacing, radius, shadows, component defaults
  * and overrides) live here so that components stay free of scattered design

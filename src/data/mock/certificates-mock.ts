@@ -9,7 +9,7 @@ import type { Certificate } from '@/types';
  * /public/images/coins so there is no external dependency.
  *
  * When a real backend (CMS / Supabase) is added, only the data-access layer in
- * `src/data/certificates.ts` needs to change — this file can simply be removed.
+ * `src/data/certificates.ts` needs to change - this file can simply be removed.
  */
 export const mockCertificates: Certificate[] = [
   {

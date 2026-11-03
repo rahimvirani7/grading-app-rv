@@ -10,7 +10,7 @@ import RotatingCoin from './RotatingCoin';
 /**
  * Premium hero: strong serif headline, supporting copy, primary + secondary
  * CTAs, and the rotating coin visual. Dark ink background with a restrained
- * radial highlight — no busy gradients.
+ * radial highlight - no busy gradients.
  */
 export default function Hero() {
   return (

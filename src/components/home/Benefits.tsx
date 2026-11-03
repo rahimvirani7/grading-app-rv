@@ -24,7 +24,7 @@ const ICONS: Record<string, IconComponent> = {
 };
 
 /**
- * "Why professional grading" — benefit cards. Icons are mapped by benefit id
+ * "Why professional grading" - benefit cards. Icons are mapped by benefit id
  * so the content stays in the data layer while presentation lives here.
  */
 export default function Benefits({ benefits }: { benefits: Benefit[] }) {
@@ -33,7 +33,7 @@ export default function Benefits({ benefits }: { benefits: Benefit[] }) {
       testId="benefits-section"
       eyebrow="Why professional grading"
       title="Grading that stands up to scrutiny"
-      subtitle="Every coin receives the same rigorous, documented treatment so its grade means something — now and decades from now."
+      subtitle="Every coin receives the same rigorous, documented treatment so its grade means something - now and decades from now."
     >
       <Grid container spacing={3} data-testid="benefits-grid">
         {benefits.map((benefit) => {

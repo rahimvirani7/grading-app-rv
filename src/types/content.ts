@@ -31,3 +31,54 @@ export interface Benefit {
   title: string;
   description: string;
 }
+
+/* ------------------------------------------------------------------ */
+/* Service fees (grading + conservation)                              */
+/* ------------------------------------------------------------------ */
+
+/** A single priced line item within a service-fee group. */
+export interface FeeLineItem {
+  id: string;
+  /** What the fee applies to (e.g. a coin value band or fee type). */
+  label: string;
+  /** The fee/price (e.g. "$35 per coin", "Please contact us"). */
+  price: string;
+  /** Optional qualifier shown alongside the price (e.g. a quantity band). */
+  note?: string;
+}
+
+/** A group of related fee line items under a sub-section heading. */
+export interface FeeGroup {
+  id: string;
+  title: string;
+  /** Optional short intro/description for the group (max ~2 sentences). */
+  description?: string;
+  items: FeeLineItem[];
+}
+
+/** A conservation tier row with value/fee/turnaround columns. */
+export interface ConservationTier {
+  id: string;
+  title: string;
+  /** Condensed description, max ~2 sentences, no third-party branding. */
+  description: string;
+  /** Maximum value per coin (e.g. "$3,000"), or "-" when not applicable. */
+  maxValue: string;
+  /** Fee per coin (e.g. "$12", "4% FMV ($25 min.)"). */
+  fee: string;
+  /** Current turnaround (e.g. "30 days + grading tier"). */
+  turnaround: string;
+}
+
+/** Top-level service-fees page content: two sections. */
+export interface ServiceFeesContent {
+  grading: {
+    /** Optional note rendered below the grading tables (e.g. "*" caveat). */
+    footnote?: string;
+    groups: FeeGroup[];
+  };
+  conservation: {
+    footnote?: string;
+    tiers: ConservationTier[];
+  };
+}

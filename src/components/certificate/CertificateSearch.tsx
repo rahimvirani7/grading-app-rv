@@ -164,12 +164,12 @@ export default function CertificateSearch() {
         </Stack>
       </Paper>
 
-      {/* Result area — polite live region for screen readers. */}
+      {/* Result area - polite live region for screen readers. */}
       <Box aria-live="polite" data-testid="cert-result-region" sx={{ mt: 3 }}>
         {status === 'notFound' && (
           <Alert severity="warning" variant="outlined" data-testid="cert-not-found-alert">
             <AlertTitle>Certificate not found</AlertTitle>
-            We couldn’t find a certificate matching{' '}
+            We couldn't find a certificate matching{' '}
             <Box component="span" sx={{ fontWeight: 700 }}>
               {searchedTerm}
             </Box>

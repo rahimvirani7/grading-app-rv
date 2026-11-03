@@ -40,7 +40,7 @@ export default function CtaBanners() {
                   variant="body1"
                   sx={{ color: 'rgba(255,255,255,0.8)', flexGrow: 1 }}
                 >
-                  Have a certificate number? Confirm a graded coin’s details in
+                  Have a certificate number? Confirm a graded coin's details in
                   seconds.
                 </Typography>
                 <Box>

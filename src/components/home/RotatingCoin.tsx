@@ -3,7 +3,7 @@ import Box from '@mui/material/Box';
 /**
  * A CSS-only 3D rotating coin.
  *
- * Built with CSS transforms and `transform-style: preserve-3d` — no 3D library.
+ * Built with CSS transforms and `transform-style: preserve-3d` - no 3D library.
  * The coin is a short cylinder: two circular faces offset along the Z axis by
  * half the coin thickness, joined by a ring of small quads that form the milled
  * edge (the cylinder wall). Because the faces have real depth and the edge
@@ -11,7 +11,7 @@ import Box from '@mui/material/Box';
  * flat ring slicing through the middle.
  *
  * The spin is defined as a plain `@keyframes` rule inside `sx` (rather than
- * Emotion's `keyframes()` helper) so this stays a server component — the
+ * Emotion's `keyframes()` helper) so this stays a server component - the
  * helper is client-only and throws when evaluated during server rendering.
  *
  * Accessibility: the whole thing is decorative (aria-hidden). Rotation is
@@ -163,7 +163,7 @@ export default function RotatingCoin() {
           The faces lie in the XY plane (facing ±Z), so the rim is a cylinder
           whose axis is Z. Each quad is therefore placed with
           `rotateZ(angle) translateX(RADIUS)` to sit around the circle at the
-          rim, then `rotateY(90deg)` so its plane is tangent — spanning the
+          rim, then `rotateY(90deg)` so its plane is tangent - spanning the
           coin's thickness (quad width) and the chord between segments (quad
           height). This keeps the edge aligned with the faces instead of
           forming a flat ring through the middle.

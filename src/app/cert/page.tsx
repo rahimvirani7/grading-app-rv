@@ -32,7 +32,7 @@ export default function CertPage() {
               Verify a graded coin
             </Typography>
             <Typography variant="subtitle1" color="text.secondary">
-              Enter a certificate number to confirm a coin’s type, year, grade,
+              Enter a certificate number to confirm a coin's type, year, grade,
               and designation.
             </Typography>
           </Stack>

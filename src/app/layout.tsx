@@ -27,7 +27,7 @@ const serifAlt = Source_Serif_4({
 export const metadata: Metadata = {
   metadataBase: new URL('https://example.com'),
   title: {
-    default: 'Meridian Coin Grading — Professional Coin Certification',
+    default: 'Meridian Coin Grading - Professional Coin Certification',
     template: '%s | Meridian Coin Grading',
   },
   description:

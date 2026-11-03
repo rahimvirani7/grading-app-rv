@@ -15,7 +15,7 @@ export default function Logo({ contrast = false }: { contrast?: boolean }) {
   return (
     <TextLink
       href="/"
-      aria-label="Meridian Coin Grading — home"
+      aria-label="Meridian Coin Grading - home"
       data-testid={contrast ? 'logo-contrast' : 'logo'}
       sx={{ display: 'inline-flex' }}
     >

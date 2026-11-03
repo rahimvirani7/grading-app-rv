@@ -4,4 +4,8 @@ export type {
   FAQCategory,
   ProcessStep,
   Benefit,
+  FeeLineItem,
+  FeeGroup,
+  ConservationTier,
+  ServiceFeesContent,
 } from './content';

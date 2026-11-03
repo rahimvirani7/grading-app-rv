@@ -11,7 +11,7 @@
  */
 
 export const palette = {
-  // Deep, authoritative navy — the primary brand color.
+  // Deep, authoritative navy - the primary brand color.
   ink: {
     900: '#0E1627',
     800: '#111B2E',
@@ -20,7 +20,7 @@ export const palette = {
     500: '#324765',
   },
 
-  // Warm metallic gold — used sparingly as the accent for a luxurious feel.
+  // Warm metallic gold - used sparingly as the accent for a luxurious feel.
   gold: {
     700: '#9A7B2E',
     600: '#B8942F',

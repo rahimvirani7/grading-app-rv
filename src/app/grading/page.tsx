@@ -13,7 +13,7 @@ import { getFaqs } from '@/data/faqs';
 export const metadata: Metadata = {
   title: 'Coin Grading Information & FAQs',
   description:
-    'Learn how professional coin grading works — the process, the grading scale, designations, authentication, and how to prepare a submission.',
+    'Learn how professional coin grading works - the process, the grading scale, designations, authentication, and how to prepare a submission.',
 };
 
 /**
@@ -73,7 +73,7 @@ export default async function GradingPage() {
               </Typography>
               <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
                 If you already have a certificate number, you can confirm a
-                graded coin’s details right now.
+                graded coin's details right now.
               </Typography>
               <ButtonLink
                 href="/cert"

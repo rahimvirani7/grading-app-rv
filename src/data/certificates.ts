@@ -6,7 +6,7 @@ import { mockCertificates } from './mock/certificates-mock';
  *
  * The rest of the application depends only on these functions, never on the
  * mock data directly. To move to a real backend later, re-implement these
- * functions against a CMS or Supabase (e.g. an async query) — the UI consuming
+ * functions against a CMS or Supabase (e.g. an async query) - the UI consuming
  * them does not need to change beyond awaiting the (already async) results.
  */
 

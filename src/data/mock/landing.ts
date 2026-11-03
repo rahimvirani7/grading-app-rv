@@ -40,7 +40,7 @@ export const benefits: Benefit[] = [
     id: 'provenance',
     title: 'Provenance',
     description:
-      'A permanent record of certification supports a coin’s history and long-term value.',
+      'A permanent record of certification supports a coin\'s history and long-term value.',
   },
 ];
 

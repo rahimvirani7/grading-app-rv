@@ -13,7 +13,7 @@ export const mockFaqs: FAQItem[] = [
     id: 'what-is-grading',
     question: 'What is coin grading?',
     answer:
-      'Coin grading is the process of evaluating a coin’s condition, authenticity, and overall quality against a consistent, published scale. A grade summarizes factors such as wear, strike, surface preservation, and eye appeal into a single standardized result that collectors and dealers can rely on.',
+      'Coin grading is the process of evaluating a coin\'s condition, authenticity, and overall quality against a consistent, published scale. A grade summarizes factors such as wear, strike, surface preservation, and eye appeal into a single standardized result that collectors and dealers can rely on.',
   },
   {
     id: 'why-grade',
@@ -37,7 +37,7 @@ export const mockFaqs: FAQItem[] = [
     id: 'how-long',
     question: 'How long does grading take?',
     answer:
-      'Turnaround time depends on the service level selected and current volumes. Estimated timeframes for each service tier are listed in your submission details. We’ll update this section with specific turnaround information as service tiers are finalized.',
+      'Turnaround time depends on the service level selected and current volumes. Estimated timeframes for each service tier are listed in your submission details. We\'ll update this section with specific turnaround information as service tiers are finalized.',
   },
   {
     id: 'prepare-submission',
@@ -49,7 +49,7 @@ export const mockFaqs: FAQItem[] = [
     id: 'after-submission',
     question: 'What happens after submission?',
     answer:
-      'Once your package is received, each coin is checked in against your submission form. You’ll receive confirmation of receipt, and the coins then move through authentication, grading, and encapsulation before being returned to you.',
+      'Once your package is received, each coin is checked in against your submission form. You\'ll receive confirmation of receipt, and the coins then move through authentication, grading, and encapsulation before being returned to you.',
   },
   {
     id: 'track-submission',
@@ -61,7 +61,7 @@ export const mockFaqs: FAQItem[] = [
     id: 'what-is-designation',
     question: 'What does a designation mean?',
     answer:
-      'A designation is an additional note that highlights a specific quality or characteristic of a coin beyond its numeric grade — for example, exceptional strike detail or mirror-like surfaces. Designations help distinguish standout examples within the same grade.',
+      'A designation is an additional note that highlights a specific quality or characteristic of a coin beyond its numeric grade - for example, exceptional strike detail or mirror-like surfaces. Designations help distinguish standout examples within the same grade.',
   },
   {
     id: 'authentication',

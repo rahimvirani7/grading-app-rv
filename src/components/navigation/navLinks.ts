@@ -8,4 +8,5 @@ export const navLinks: NavLink[] = [
   { label: 'Home', href: '/' },
   { label: 'Certificate Lookup', href: '/cert' },
   { label: 'How It Works', href: '/grading' },
+  { label: 'Service Fees', href: '/service-fees' },
 ];
