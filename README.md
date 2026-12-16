@@ -22,6 +22,7 @@ without a UI rewrite.
 ```bash
 npm run dev     # start the dev server
 npm run build   # produce the static export in ./out
+npm run deploy  # build and publish ./out to the gh-pages branch
 npm run lint    # lint
 ```
 
@@ -104,8 +105,20 @@ The app is a static export and ships a `public/.nojekyll` file so `_next`
 assets are served correctly. When hosting under a repository sub-path, set
 `NEXT_PUBLIC_BASE_PATH` (e.g. `/grading-app-rv`) at build time — `next.config.ts`
 applies it to `basePath`/`assetPrefix`, and `lib/assetPath.ts` applies it to
-directly-referenced static assets (coin images). A GitHub Actions workflow is
-intentionally not included yet.
+directly-referenced static assets (coin images).
+
+Deployment uses the [`gh-pages`](https://www.npmjs.com/package/gh-pages) dev
+dependency. No GitHub Actions workflow is included.
+
+1. Create `.env.production` (git-ignored) containing
+   `NEXT_PUBLIC_BASE_PATH=/grading-app-rv`. Next.js loads it automatically
+   during `next build`.
+2. Run `npm run deploy`. It builds the site and pushes `./out` to the
+   `gh-pages` branch.
+3. In the repository on GitHub, open Settings → Pages and set the source to
+   "Deploy from a branch", branch `gh-pages`, folder `/ (root)`. This is only
+   needed once, and GitHub sometimes enables it automatically.
+4. The site is served at `https://<user>.github.io/grading-app-rv/`.
 
 ---
 
