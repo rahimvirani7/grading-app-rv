@@ -11,8 +11,9 @@ import Alert from '@mui/material/Alert';
 import AlertTitle from '@mui/material/AlertTitle';
 import CircularProgress from '@mui/material/CircularProgress';
 import Typography from '@mui/material/Typography';
+import IconButton from '@mui/material/IconButton';
 import SearchIcon from '@mui/icons-material/Search';
-import RestartAltIcon from '@mui/icons-material/RestartAlt';
+import CancelIcon from '@mui/icons-material/Cancel';
 import { findCertificateByNumber } from '@/data/certificates';
 import type { Certificate } from '@/types';
 import CertificateResult from './CertificateResult';
@@ -76,6 +77,11 @@ export default function CertificateSearch() {
   };
 
   const isLoading = status === 'loading';
+  // Same visibility rule the old Reset button used: something to clear
+  // (typed text or a shown result) and no search in flight.
+  const canClear =
+    !isLoading &&
+    (query.length > 0 || status === 'found' || status === 'notFound');
 
   return (
     <Box data-testid="cert-search">
@@ -110,6 +116,12 @@ export default function CertificateSearch() {
                 : ' '
             }
             disabled={isLoading}
+            onKeyDown={(e) => {
+              if (e.key === 'Escape' && canClear) {
+                e.preventDefault();
+                handleReset();
+              }
+            }}
             slotProps={{
               input: {
                 startAdornment: (
@@ -117,6 +129,20 @@ export default function CertificateSearch() {
                     <SearchIcon fontSize="small" color="disabled" />
                   </InputAdornment>
                 ),
+                endAdornment: canClear ? (
+                  <InputAdornment position="end">
+                    {/* Default size keeps a ~36px touch target. */}
+                    <IconButton
+                      aria-label="Clear certificate number"
+                      data-testid="cert-search-clear"
+                      onClick={handleReset}
+                      edge="end"
+                      color="primary"
+                    >
+                      <CancelIcon fontSize="small" />
+                    </IconButton>
+                  </InputAdornment>
+                ) : null,
               },
               htmlInput: {
                 'aria-label': 'Certificate number',
@@ -125,42 +151,24 @@ export default function CertificateSearch() {
               },
             }}
           />
-          <Stack direction="row" spacing={1.5} sx={{ pt: { sm: 0.25 } }}>
-            <Button
-              type="submit"
-              variant="contained"
-              color="primary"
-              size="large"
-              data-testid="cert-search-submit"
-              disabled={isLoading}
-              startIcon={
-                isLoading ? (
-                  <CircularProgress size={18} color="inherit" />
-                ) : (
-                  <SearchIcon />
-                )
-              }
-              sx={{ whiteSpace: 'nowrap' }}
-            >
-              {isLoading ? 'Searching' : 'Search Certificate'}
-            </Button>
-            {(status === 'found' ||
-              status === 'notFound' ||
-              query.length > 0) && (
-                <Button
-                  type="button"
-                  variant="text"
-                  color="primary"
-                  size="large"
-                  data-testid="cert-search-reset"
-                  onClick={handleReset}
-                  disabled={isLoading}
-                  startIcon={<RestartAltIcon />}
-                >
-                  Reset
-                </Button>
-              )}
-          </Stack>
+          <Button
+            type="submit"
+            variant="contained"
+            color="primary"
+            size="large"
+            data-testid="cert-search-submit"
+            disabled={isLoading}
+            startIcon={
+              isLoading ? (
+                <CircularProgress size={18} color="inherit" />
+              ) : (
+                <SearchIcon />
+              )
+            }
+            sx={{ whiteSpace: 'nowrap', flexShrink: 0, mt: { sm: 0.25 } }}
+          >
+            {isLoading ? 'Searching' : 'Search Certificate'}
+          </Button>
         </Stack>
       </Paper>
 
