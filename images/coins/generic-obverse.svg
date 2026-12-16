@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Coin obverse placeholder">
+  <defs>
+    <radialGradient id="g" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#F3E3A8"/>
+      <stop offset="40%" stop-color="#D8B95C"/>
+      <stop offset="78%" stop-color="#B8942F"/>
+      <stop offset="100%" stop-color="#8C6E22"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="94" fill="url(#g)"/>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#6E5417" stroke-width="3" opacity="0.5"/>
+  <circle cx="100" cy="100" r="80" fill="none" stroke="#6E5417" stroke-width="1.5" opacity="0.45"/>
+  <path d="M100 52 L112 90 L152 90 L120 113 L132 151 L100 128 L68 151 L80 113 L48 90 L88 90 Z" fill="#6E5417" opacity="0.65"/>
+</svg>

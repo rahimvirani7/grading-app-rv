@@ -1,0 +1,36 @@
+2:"$Sreact.fragment"
+3:"/grading-app-rv/_next/static/chunks/1wjmsibptydij.js"
+4:"/grading-app-rv/_next/static/chunks/3ppfsg48n-j2s.js"
+5:"/grading-app-rv/_next/static/chunks/2ly63147ze2wv.js"
+6:"/grading-app-rv/_next/static/chunks/0b3-fuuirkrq9.js"
+7:"/grading-app-rv/_next/static/chunks/0e_cx3rlj9u2k.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+e:"/grading-app-rv/_next/static/chunks/0h-r-106equ2n.js"
+f:"/grading-app-rv/_next/static/chunks/3ywd0d9c7a1b9.js"
+10:I[36729,["$3","$4","$5","$6","$7","$e","$f"],"default"]
+11:I[66919,["$3","$4","$5","$6","$7","$e","$f"],"default"]
+12:I[64550,["$3","$4","$5","$6","$7","$e","$f"],"default"]
+13:I[53488,["$3","$4","$5","$6","$7","$e","$f"],"default"]
+14:I[63839,["$3","$4","$5","$6","$7","$e","$f"],"default"]
+15:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$3","$4","$5","$6","$7"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$3","$4","$5","$6","$7"],"$1b"]
+1d:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L10",null,{"data-testid":"cert-page-intro","sx":{"backgroundColor":"grey.100","borderBottom":"1px solid","borderColor":"divider"},"children":["$","$L11",null,{"sx":{"py":{"xs":5,"md":7}},"children":["$","$L12",null,{"spacing":1.5,"sx":{"maxWidth":640},"children":[["$","$L13",null,{"variant":"overline","color":"secondary.dark","children":"Certificate Lookup"}],["$","$L13",null,{"variant":"h2","component":"h1","data-testid":"cert-page-title","children":"Verify a graded coin"}],["$","$L13",null,{"variant":"subtitle1","color":"text.secondary","children":"Enter a certificate number to confirm a coin's type, year, grade, and designation."}]]}]}]}],["$","$L11",null,{"data-testid":"cert-page-body","sx":{"py":{"xs":5,"md":7}},"children":["$","$L14",null,{}]}]],[["$","script","script-0",{"src":"/grading-app-rv/_next/static/chunks/0h-r-106equ2n.js","async":true}],["$","script","script-1",{"src":"/grading-app-rv/_next/static/chunks/3ywd0d9c7a1b9.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$c"}}]]
+1:[["children",{"s":"cert","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Certificate Lookup | Meridian Coin Grading"}],["$","meta","1",{"name":"description","content":"Verify a graded coin by entering its certificate number. Confirm the coin type, year, grade, and designation."}],["$","meta","2",{"name":"application-name","content":"Meridian Coin Grading"}],["$","meta","3",{"name":"keywords","content":"coin grading,coin certification,numismatics,certificate lookup,coin authentication"}],["$","meta","4",{"property":"og:title","content":"Meridian Coin Grading"}],["$","meta","5",{"property":"og:description","content":"Professional, independent coin grading and certification."}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Meridian Coin Grading"}],["$","meta","9",{"name":"twitter:description","content":"Professional, independent coin grading and certification."}],["$","link","10",{"rel":"icon","href":"/grading-app-rv/icon.svg?icon.2a71vyv-xuebw.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1d","11",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$c"}},"a":"$@1f","u":"$@20","b":"Kfu6rA8SUL6jx_9JNnaJY"}
+17:null
+20:true
+c:300
+c:C
+1f:0
+a:"$undefined"
+1e:"$undefined"
+18:"$undefined"
