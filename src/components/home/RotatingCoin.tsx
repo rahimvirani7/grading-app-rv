@@ -1,4 +1,5 @@
 import Box from '@mui/material/Box';
+import { BRAND_MARK_VIEWBOX, BrandMarkPaths } from '@/components/common/BrandMark';
 
 /**
  * A CSS-only 3D rotating coin.
@@ -64,11 +65,20 @@ function CoinFace({ side }: { side: 'obverse' | 'reverse' }) {
           opacity="0.6"
         />
         {isObverse ? (
-          <path
-            d="M50 24 L56.5 42.5 L76 42.5 L60 54 L66 73 L50 61.5 L34 73 L40 54 L24 42.5 L43.5 42.5 Z"
+          // Brand lion, struck into the face. 58 wide keeps the 521:413
+          // artwork (46 tall) centered inside the r=46 inner rim.
+          <svg
+            x="21"
+            y="27"
+            width="58"
+            height="46"
+            viewBox={BRAND_MARK_VIEWBOX}
             fill="currentColor"
             opacity="0.85"
-          />
+            data-testid="coin-brand-mark"
+          >
+            <BrandMarkPaths />
+          </svg>
         ) : (
           <>
             <circle

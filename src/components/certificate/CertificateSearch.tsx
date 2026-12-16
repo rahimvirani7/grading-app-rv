@@ -29,6 +29,9 @@ import CertificateResult from './CertificateResult';
  */
 type Status = 'idle' | 'loading' | 'found' | 'notFound' | 'invalid';
 
+// Shared height so the input and submit button line up exactly 50px.
+const CONTROL_HEIGHT = 50;
+
 export default function CertificateSearch() {
   const [query, setQuery] = React.useState('');
   const [status, setStatus] = React.useState<Status>('idle');
@@ -95,7 +98,7 @@ export default function CertificateSearch() {
       >
         <Stack
           direction={{ xs: 'column', sm: 'row' }}
-          spacing={2}
+          spacing={1.5}
           sx={{ alignItems: { xs: 'stretch', sm: 'flex-start' } }}
         >
           <TextField
@@ -124,6 +127,7 @@ export default function CertificateSearch() {
             }}
             slotProps={{
               input: {
+                sx: { height: CONTROL_HEIGHT },
                 startAdornment: (
                   <InputAdornment position="start">
                     <SearchIcon fontSize="small" color="disabled" />
@@ -165,7 +169,7 @@ export default function CertificateSearch() {
                 <SearchIcon />
               )
             }
-            sx={{ whiteSpace: 'nowrap', flexShrink: 0, mt: { sm: 0.25 } }}
+            sx={{ whiteSpace: 'nowrap', flexShrink: 0, height: CONTROL_HEIGHT }}
           >
             {isLoading ? 'Searching' : 'Search Certificate'}
           </Button>

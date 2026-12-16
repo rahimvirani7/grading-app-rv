@@ -58,7 +58,7 @@ src/
 │   ├── certificate/     # Search, result card, coin image
 │   ├── grading/         # FAQ accordion
 │   ├── service-fees/    # Fee group table + conservation table
-│   └── common/          # Logo, Section
+│   └── common/          # BrandMark, Logo, Section
 ├── data/
 │   ├── certificates.ts  # Data-access layer (findCertificateByNumber, ...)
 │   ├── faqs.ts
