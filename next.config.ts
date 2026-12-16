@@ -24,8 +24,10 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   trailingSlash: true,
+  // Don't generate AGENTS.md for AI coding agents.
+  agentRules: false,
   experimental: {
-    agentUpgrade: 'security',
+    agentUpgrade: false,
   },
 };
 
